@@ -5,8 +5,8 @@ I’m Sam Texas. I coach business owners and executives on building with AI, and
 This is the workshop: the tools I build for myself, and how I set up Claude Code.
 
 **What I’m learning**
+- [You should be hiring mullets. (write that down)](https://heysamtexas.com/notes/hire-a-mullet/)
 - [Four agents were plenty. On one repo.](https://heysamtexas.com/notes/swarms/)
 - [I’ve already told the other AI.](https://heysamtexas.com/notes/memory/)
-- [Go build a toy.](https://heysamtexas.com/notes/playing/)
 
 [heysamtexas.com](https://heysamtexas.com) · [Work with me](https://heysamtexas.com/ai-enablement/) · [Book a conversation](https://heysamtexas.com/book/)
